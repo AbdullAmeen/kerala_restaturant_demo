@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="The Kerala Kitchen - Authentic Kerala Kitchen offering coastal fish curries, Malabar biryani, and thattukada classics."
+    />
+    <title>The Kerala Kitchen – Authentic Kerala Kitchen</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav-container">
+        <a class="logo" href="#top">The Kerala Kitchen</a>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav id="navLinks">
+          <div class="links">
+            <a href="#zones">Dining</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#locations">Locations</a>
+          </div>
+          <a class="btn nav-btn" href="#locations">Visit Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="jelly-orb orb-ruby" aria-hidden="true"></div>
+        <div class="jelly-orb orb-purple" aria-hidden="true"></div>
+
+        <div class="wrap hero-content">
+          <div class="eyebrow">Authentic Kerala Kitchen</div>
+          <h1>The Kerala Kitchen</h1>
+          <div class="orn"></div>
+          <p class="hero-sub">
+            Coastal fish curries, Malabar biryani and sizzling thattukada
+            classics, served beneath brass lamps and teak lattice.
+          </p>
+          <div class="btns">
+            <a class="btn" href="#locations">Find a location</a>
+            <a class="btn ghost" href="#menu">View menu</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="zones">
+        <div class="wrap">
+          <div class="eyebrow">Three ways to dine</div>
+          <h2>One kitchen, three moods</h2>
+          <p class="lead">
+            Pick the setting that suits your evening: breezy, intimate or grand.
+          </p>
+          <div class="zones">
+            <article class="card">
+              <div class="ph" aria-hidden="true"><img src="img/coastal_varantha.jpg" alt="img"></div>
+              <div class="body">
+                <h3>Coastal Veranda</h3>
+                <p>
+                  Open-air seating with sea-breeze vibes, wooden lattice and
+                  soft lamplight.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ph c" aria-hidden="true"><img src="img/urban_Booths.jpg" alt="img"></div>
+              <div class="body">
+                <h3>Urban Booths</h3>
+                <p>
+                  Plush booths for quiet dates, late-evening conversations and
+                  small celebrations.
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ph b" aria-hidden="true"><img src="img/malabar_floor.jpg" alt="img"></div>
+              <div class="body">
+                <h3>Malabar Floor</h3>
+                <p>
+                  An elevated dining hall with teak panelling and glowing brass
+                  Nilavilakku.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="band">
+        <div class="wrap">
+          <div class="eyebrow">Signature menu</div>
+          <h2>From our kitchen</h2>
+          <div class="tabs" role="tablist">
+            <button class="tab on" data-f="all">All</button>
+            <button class="tab" data-f="rice">Rice &amp; Biryani</button>
+            <button class="tab" data-f="fish">Seafood</button>
+            <button class="tab" data-f="chicken">Chicken</button>
+            <button class="tab" data-f="bread">Breads</button>
+          </div>
+          <div class="dishes" id="dishes"></div>
+        </div>
+      </section>
+
+      <section id="reviews">
+        <div class="wrap">
+          <div class="eyebrow">Guestbook</div>
+          <h2>What our guests say</h2>
+          <p class="lead">
+            Honest feedback from people who love authentic Kerala flavors.
+          </p>
+          <div class="reviews-grid" id="reviews-grid"></div>
+        </div>
+      </section>
+
+      <section id="locations" class="band">
+        <div class="wrap">
+          <div class="eyebrow">Find us</div>
+          <h2>Two kitchens, one tradition</h2>
+          <p class="lead">
+            Walk-ins always welcome. Visit us at either of our Kerala locations.
+          </p>
+          <div class="zones locations-grid">
+            <article class="card loc">
+              <span class="tag">Flagship</span>
+              <h3>Kochi – Marine Drive</h3>
+              <p>
+                Waterfront dining with the Coastal Veranda and Malabar Floor.
+              </p>
+              <ul>
+                <li>📍 12 Marine Drive, Ernakulam, Kochi</li>
+                <li>🕛 12 PM – 11 PM daily</li>
+                <li>📞 +91 00000 00001</li>
+              </ul>
+              <a
+                class="btn"
+                >Get directions</a
+              >
+            </article>
+            <article class="card loc">
+              <span class="tag">Malabar</span>
+              <h3>Kozhikode – Beach Road</h3>
+              <p>
+                Urban booths and a Malabar-inspired dining floor near the beach.
+              </p>
+              <ul>
+                <li>📍 8 Beach Road, Kozhikode</li>
+                <li>🕛 12 PM – 11 PM daily</li>
+                <li>📞 +91 00000 00002</li>
+              </ul>
+              <a
+                class="btn"
+                >Get directions</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap grid">
+        <div>
+          <h3>The Kerala Kitchen</h3>
+          <p>Authentic Kerala Kitchen. Slow-cooked recipes, honest spice.</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon – Sun<br />12:00 PM – 11:00 PM</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>thekeralakitchen.@example.com<br />+91 00000 00000</p>
+        </div>
+      </div>
+ <div class="wrap copyright">
+  <span>© 2026 The Kerala Kitchen. All rights reserved.</span>
+  <span class="demo-note">
+    Disclaimer: This website is a portfolio showcase created for demonstration purposes only and does not represent a real restaurant.
+  </span>
+</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
