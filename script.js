@@ -1,12 +1,12 @@
 // MENU DATA
 const dishes = [
-  ["rice", "img/1.png", "Malabar Chicken Biryani", "Fragrant Kaima rice layered with spiced chicken, fried onions and ghee.", "₹380"],
-  ["fish", "img/5.png", "Karimeen Pollichathu", "Pearl spot marinated in masala, wrapped in banana leaf and roasted.", "₹520"],
-  ["fish", "img/7.png", "Kerala Fish Curry", "Red kodampuli curry simmered in a traditional mann chatti.", "₹340"],
-  ["chicken", "img/6.png", "Chicken Fry (Thattukada)", "Golden, crisp and tossed with curry leaf and pepper.", "₹320"],
-  ["bread", "img/3.png", "Appam", "Lacy-edged fermented rice hoppers with a soft centre.", "₹60"],
-  ["bread", "img/2.png", "Malabar Parotta", "Flaky layered flatbread, perfect with any curry.", "₹50"],
-  ["rice", "img/4.png", "Kappa & Meen", "Boiled tapioca served with spicy fish curry.", "₹290"],
+  ["rice", "img/1.webp", "Malabar Chicken Biryani", "Fragrant Kaima rice layered with spiced chicken, fried onions and ghee.", "₹380"],
+  ["fish", "img/5.webp", "Karimeen Pollichathu", "Pearl spot marinated in masala, wrapped in banana leaf and roasted.", "₹520"],
+  ["fish", "img/7.webp", "Kerala Fish Curry", "Red kodampuli curry simmered in a traditional mann chatti.", "₹340"],
+  ["chicken", "img/6.webp", "Chicken Fry (Thattukada)", "Golden, crisp and tossed with curry leaf and pepper.", "₹320"],
+  ["bread", "img/3.webp", "Appam", "Lacy-edged fermented rice hoppers with a soft centre.", "₹60"],
+  ["bread", "img/2.webp", "Malabar Parotta", "Flaky layered flatbread, perfect with any curry.", "₹50"],
+  ["rice", "img/4.webp", "Kappa & Meen", "Boiled tapioca served with spicy fish curry.", "₹290"],
 ];
 
 // REVIEWS DATA
